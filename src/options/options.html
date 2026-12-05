@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>HeaderPup Options</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <div id="banners">
+      <div id="permission" class="banner warn" hidden>
+        <span>HeaderPup needs access to all sites to modify request headers.</span>
+        <button id="grant" type="button" class="btn primary">Grant access</button>
+        <small id="permission-detail"></small>
+      </div>
+      <div id="dnr-error" class="banner error" hidden></div>
+    </div>
+    <div class="layout">
+      <aside>
+        <header class="brand">
+          <h1>HeaderPup</h1>
+          <small id="version"></small>
+        </header>
+        <h2 id="profiles-title" class="side-title">Profiles</h2>
+        <ul id="profiles" aria-labelledby="profiles-title"></ul>
+        <button id="add-profile" type="button" class="btn ghost">+ New profile</button>
+        <section class="settings" aria-labelledby="settings-title">
+          <h2 id="settings-title" class="side-title">Options</h2>
+          <label class="check">
+            <input id="setting-reload" type="checkbox" />
+            <span>Reload page after profile changes</span>
+          </label>
+          <label class="check">
+            <input id="setting-badge-active" type="checkbox" />
+            <span>Always show active profile badge</span>
+          </label>
+          <div class="backup">
+            <button id="export" type="button" class="btn">Export…</button>
+            <button id="import" type="button" class="btn">Import…</button>
+            <input id="import-file" type="file" accept=".json,application/json" hidden />
+          </div>
+          <div id="backup-msg" class="backup-msg" role="status"></div>
+        </section>
+      </aside>
+      <main id="editor"></main>
+    </div>
+    <script src="options.js"></script>
+  </body>
+</html>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg viewBox="0 0 128 128" width="128" height="128" version="1.1" xmlns="http://www.w3.org/2000/svg">
+  <!-- Simplified paw for 16px: chunkier shapes, wider gaps so toes stay distinct. -->
+  <g fill="#6f6f91">
+    <!-- toes -->
+    <ellipse cx="15" cy="58" rx="14" ry="18" />
+    <ellipse cx="43" cy="22" rx="15" ry="20" />
+    <ellipse cx="85" cy="22" rx="15" ry="20" />
+    <ellipse cx="113" cy="58" rx="14" ry="18" />
+    <!-- main pad -->
+    <path d="M64 62 C84 62 104 84 106 102 C108 118 96 126 82 124 C74 123 70 119 64 119 C58 119 54 123 46 124 C32 126 20 118 22 102 C24 84 44 62 64 62 Z" />
+  </g>
+</svg>
