@@ -24,7 +24,7 @@ const result = spawnSync(
     'sign',
     '--source-dir', resolve(here, 'dist'),
     '--artifacts-dir', resolve(here, 'web-ext-artifacts'),
-    '--channel', 'unlisted',
+    '--channel', 'listed',
     '--api-key', key,
     '--api-secret', secret,
   ],
